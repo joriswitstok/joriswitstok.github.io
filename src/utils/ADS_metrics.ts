@@ -1,4 +1,4 @@
-export const latest_update = '3 December, 2026';
+export const latest_update = '4 December, 2026';
 export const n_papers_tot = 162;
 export const n_papers_ref = 128;
 export const n_papers_first = 10;
