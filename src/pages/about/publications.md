@@ -5,7 +5,7 @@ layout: '~/layouts/MarkdownLayout.astro'
 ---
 
 ## Summary
-162 publications (129 refereed), of which 10 as first author. Metrics:
+163 publications (129 refereed), of which 10 as first author. Metrics:
 - 168374 reads, 86591 downloads, 16671 citations
 - h-index: 71, m-index: 11.8, g-index: 128
 - i10-index: 138, i100-index: 51, read10-index: 1488.2
@@ -66,11 +66,13 @@ Last updated: 7 December, 2026.
 
 - Curtis-Lake, E., et al. (incl. J. Witstok), 2023, _Nature Astronomy_, [7, 622](https://doi.org/10.1038/s41550-023-01918-w). 'Spectroscopic confirmation of four metal-poor galaxies at z = 10.3-13.2' (542 citations).
 
-## Other (138)
+## Other (139)
 
 - Pérez-González, P., et al. (incl. J. Witstok), 2026, _The Astrophysical Journal_, [1012, 226](https://doi.org/10.3847/1538-4357/aeb37e). 'Little Red Dots: One Photometric Tag Concealing Diverse Spectroscopic Flavors of Massive Star Formation and Black Hole Activity' (77 citations).
 
 - Sneppen, A., et al. (incl. J. Witstok), 2026, _Astronomy and Astrophysics_, [716, A8](https://doi.org/10.1051/0004-6361/202660334). 'Paschen jumps in little red dots: Evidence of nebular continua' (21 citations).
+
+- Trussler, J., et al. (incl. J. Witstok), 2026, arXiv e-prints, [2612.06269](https://scixplorer.org/abs/2026arXiv261206269T). 'The blueprint of primeval galaxy assembly: strong UV line boosts tracing hard radiation fields unveiled in $z &gt; 9$ JADES NIRCam galaxies'.
 
 - Algera, H., et al. (incl. J. Witstok), 2026, arXiv e-prints, [2611.32342](https://doi.org/10.48550/arXiv.2611.32342). 'The ALMA REBELS Survey: multi-band dust continuum observations reveal heavily obscured starbursts among UV-bright galaxies at $z\sim7$'.
 
@@ -132,9 +134,9 @@ Last updated: 7 December, 2026.
 
 - Helton, J., et al. (incl. J. Witstok), 2026, _The Astrophysical Journal Letters_, [1004, L30](https://doi.org/10.3847/2041-8213/ae7446). 'Ionizing Photon Production Efficiencies and Chemical Abundances at Cosmic Dawn Revealed by Ultradeep Rest-frame Optical Spectroscopy of JADES-GS-z14-0' (29 citations).
 
-- Nikopoulos, G., et al. (incl. J. Witstok), 2026, arXiv e-prints, [2606.31515](https://doi.org/10.48550/arXiv.2606.31515). 'The metallicities of little red dot host galaxies: LRDs are metal poor, but not pristine' (13 citations).
-
 - Nikopoulos, G., et al. (incl. J. Witstok), 2026, _Astronomy and Astrophysics_, [710, A136](https://doi.org/10.1051/0004-6361/202557604). 'Evidence of violation of case B recombination in little red dots' (48 citations).
+
+- Nikopoulos, G., et al. (incl. J. Witstok), 2026, arXiv e-prints, [2606.31515](https://doi.org/10.48550/arXiv.2606.31515). 'The metallicities of little red dot host galaxies: LRDs are metal poor, but not pristine' (13 citations).
 
 - Pollock, C., et al. (incl. J. Witstok), 2026, arXiv e-prints, [2606.13078](https://doi.org/10.48550/arXiv.2606.13078). 'Chemical signatures from the first stars embedded in metal-poor gas in galaxies at cosmic dawn' (13 citations).
 
