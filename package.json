@@ -50,7 +50,7 @@
     "@types/mdx": "^2.0.14",
     "@typescript-eslint/eslint-plugin": "^8.74.0",
     "@typescript-eslint/parser": "^8.74.0",
-    "astro-compress": "^2.4.3",
+    "astro-compress": "^2.4.4",
     "astro-eslint-parser": "^3.0.0",
     "eslint": "^10.16.0",
     "eslint-plugin-astro": "^3.1.0",
