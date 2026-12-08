@@ -9,8 +9,9 @@ current_date = date.today().strftime("%-d %B, %Y")
 
 exclude_bibcodes = ["2024Natur.630E...2M", "2025MNRAS.538..280U"]
 # Papers to leave out of or add to the "major contributions" section, overriding the author-position criterion below
-exclude_major_contr_bibcodes = ["2025ApJ...988L...5N", "2026arXiv260426750O", "2026A&A...711A.298P", "2026arXiv260630787H",
-                                "2025ApJ...987L...2H", "2024A&A...683A.238J", "2024MNRAS.529L...1J", "2024arXiv240611997K"]
+exclude_major_contr_bibcodes = ["2024A&A...683A.238J", "2024MNRAS.529L...1J", "2024arXiv240611997K", "2025ApJ...987L...2H",
+                                "2025ApJ...988L...5N", "2026A&A...711A.298P", "2026arXiv260426750O", "2026arXiv260630787H",
+                                "2026arXiv261138199A"]
 include_major_contr_bibcodes = ["2024Natur.633..318C", "2023NatAs...7..622C"]
 
 # Retrieve API token as argument
