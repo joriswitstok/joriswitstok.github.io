@@ -6,13 +6,13 @@ layout: '~/layouts/MarkdownLayout.astro'
 
 ## Summary
 163 publications (129 refereed), of which 10 as first author. Metrics:
-- 168374 reads, 86591 downloads, 16671 citations
+- 168376 reads, 86593 downloads, 16671 citations
 - h-index: 71, m-index: 11.8, g-index: 128
-- i10-index: 138, i100-index: 51, read10-index: 1488.2
+- i10-index: 138, i100-index: 51, read10-index: 1457.6
 - tori index: 5.0, riq index: 371.0
 
 Based on the [SAO/NASA Astrophysics Data System (ADS)](https://ui.adsabs.harvard.edu/).
-Last updated: 7 December, 2026.
+Last updated: 8 December, 2026.
 
 ## First author (10)
 
@@ -36,7 +36,7 @@ Last updated: 7 December, 2026.
 
 - Witstok, J., Puchwein, E., Kulkarni, G., Smit, R., et al., 2021, _Astronomy and Astrophysics_, [650, A98](https://doi.org/10.1051/0004-6361/202040187). 'Prospects for observing the low-density cosmic web in Lyman-α emission' (25 citations).
 
-## Major contributions (14)
+## Major contributions (13)
 
 - Helton, J., Witstok, J., et al., 2026, arXiv e-prints, [2609.38080](https://doi.org/10.48550/arXiv.2609.38080). 'Discovery of the Lyman-$α$ Forest in a Star-Forming Galaxy at $z \approx 7.57$: Implications for the Timing and Topology of Cosmic Reionization' (3 citations).
 
@@ -54,8 +54,6 @@ Last updated: 7 December, 2026.
 
 - Maiolino, R., Scholtz, J., Witstok, J., et al., 2024, _Nature_, [627, 59](https://doi.org/10.1038/s41586-024-07052-5). 'A small and vigorous black hole in the early Universe' (597 citations).
 
-- Aranguré, O., Kumari, N., Leitherer, C., Witstok, J., et al., 2026, arXiv e-prints, [2611.38199](https://doi.org/10.48550/arXiv.2611.38199). 'Investigating the highly ionized gas in UM 461: a reionization era analog'.
-
 - Maiolino, R., Übler, H., Perna, M., Witstok, J., et al., 2026, arXiv e-prints, [2603.20362](https://doi.org/10.48550/arXiv.2603.20362). 'The search for Population III: Confirmation of a HeII emitter with no metal lines at z=10.6' (36 citations).
 
 - Looser, T., D'Eugenio, F., Maiolino, R., Witstok, J., et al., 2024, _Nature_, [629, 53](https://doi.org/10.1038/s41586-024-07227-0). 'A recently quenched galaxy 700 million years after the Big Bang' (232 citations).
@@ -66,7 +64,7 @@ Last updated: 7 December, 2026.
 
 - Curtis-Lake, E., et al. (incl. J. Witstok), 2023, _Nature Astronomy_, [7, 622](https://doi.org/10.1038/s41550-023-01918-w). 'Spectroscopic confirmation of four metal-poor galaxies at z = 10.3-13.2' (542 citations).
 
-## Other (139)
+## Other (140)
 
 - Pérez-González, P., et al. (incl. J. Witstok), 2026, _The Astrophysical Journal_, [1012, 226](https://doi.org/10.3847/1538-4357/aeb37e). 'Little Red Dots: One Photometric Tag Concealing Diverse Spectroscopic Flavors of Massive Star Formation and Black Hole Activity' (77 citations).
 
@@ -75,6 +73,8 @@ Last updated: 7 December, 2026.
 - Trussler, J., et al. (incl. J. Witstok), 2026, arXiv e-prints, [2612.06269](https://scixplorer.org/abs/2026arXiv261206269T). 'The blueprint of primeval galaxy assembly: strong UV line boosts tracing hard radiation fields unveiled in $z &gt; 9$ JADES NIRCam galaxies'.
 
 - Algera, H., et al. (incl. J. Witstok), 2026, arXiv e-prints, [2611.32342](https://doi.org/10.48550/arXiv.2611.32342). 'The ALMA REBELS Survey: multi-band dust continuum observations reveal heavily obscured starbursts among UV-bright galaxies at $z\sim7$'.
+
+- Aranguré, O., Kumari, N., Leitherer, C., Witstok, J., et al., 2026, arXiv e-prints, [2611.38199](https://doi.org/10.48550/arXiv.2611.38199). 'Investigating the highly ionized gas in UM 461: a reionization era analog'.
 
 - Genesis Community (incl. J. Witstok), 2026, arXiv e-prints, [2611.07027](https://doi.org/10.48550/arXiv.2611.07027). 'Why a Multi-Cycle Treasury Program is Essential to Maximize JWST's Scientific Contributions to Galaxy Formation' (1 citation).
 
@@ -94,9 +94,9 @@ Last updated: 7 December, 2026.
 
 - Heintz, K., et al. (incl. J. Witstok), 2026, _The Open Journal of Astrophysics_, [9, 72038](https://doi.org/10.33232/001c.172038). 'Evidence for inefficient dust production in a massive, metal-rich galaxy at z=7.13 uncovered by JWST and ALMA' (15 citations).
 
-- Looser, T., et al. (incl. J. Witstok), 2026, arXiv e-prints, [2610.41489](https://scixplorer.org/abs/2026arXiv261041489L). 'OASIS I: Spectroscopy of Mini-Quenched and Lulling Galaxies Constrains the Quiet Side of Bursty Star Formation at z > 4' (1 citation).
-
 - Looser, T., et al. (incl. J. Witstok), 2026, arXiv e-prints, [2610.41490](https://scixplorer.org/abs/2026arXiv261041490L). 'OASIS II: The Ionized Gas Traces Feedback-Driven Declines into the Quiet Side of Bursty Star Formation at z > 4' (1 citation).
+
+- Looser, T., et al. (incl. J. Witstok), 2026, arXiv e-prints, [2610.41489](https://scixplorer.org/abs/2026arXiv261041489L). 'OASIS I: Spectroscopy of Mini-Quenched and Lulling Galaxies Constrains the Quiet Side of Bursty Star Formation at z > 4' (1 citation).
 
 - Puskás, D., et al. (incl. J. Witstok), 2026, _Monthly Notices of the Royal Astronomical Society_, [552, stag1698](https://doi.org/10.1093/mnras/stag1698). 'Mergers lighting the early Universe: modest star formation enhancement without evidence for AGN or Lyα triggering' (20 citations).
 
@@ -134,9 +134,9 @@ Last updated: 7 December, 2026.
 
 - Helton, J., et al. (incl. J. Witstok), 2026, _The Astrophysical Journal Letters_, [1004, L30](https://doi.org/10.3847/2041-8213/ae7446). 'Ionizing Photon Production Efficiencies and Chemical Abundances at Cosmic Dawn Revealed by Ultradeep Rest-frame Optical Spectroscopy of JADES-GS-z14-0' (29 citations).
 
-- Nikopoulos, G., et al. (incl. J. Witstok), 2026, _Astronomy and Astrophysics_, [710, A136](https://doi.org/10.1051/0004-6361/202557604). 'Evidence of violation of case B recombination in little red dots' (48 citations).
-
 - Nikopoulos, G., et al. (incl. J. Witstok), 2026, arXiv e-prints, [2606.31515](https://doi.org/10.48550/arXiv.2606.31515). 'The metallicities of little red dot host galaxies: LRDs are metal poor, but not pristine' (13 citations).
+
+- Nikopoulos, G., et al. (incl. J. Witstok), 2026, _Astronomy and Astrophysics_, [710, A136](https://doi.org/10.1051/0004-6361/202557604). 'Evidence of violation of case B recombination in little red dots' (48 citations).
 
 - Pollock, C., et al. (incl. J. Witstok), 2026, arXiv e-prints, [2606.13078](https://doi.org/10.48550/arXiv.2606.13078). 'Chemical signatures from the first stars embedded in metal-poor gas in galaxies at cosmic dawn' (13 citations).
 
