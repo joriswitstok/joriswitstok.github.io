@@ -6,13 +6,13 @@ layout: '~/layouts/MarkdownLayout.astro'
 
 ## Summary
 164 publications (129 refereed), of which 10 as first author. Metrics:
-- 168561 reads, 86777 downloads, 16683 citations
+- 168614 reads, 86830 downloads, 16688 citations
 - h-index: 71, m-index: 11.8, g-index: 128
-- i10-index: 140, i100-index: 51, read10-index: 1453.3
+- i10-index: 140, i100-index: 51, read10-index: 1451.3
 - tori index: 4.8, riq index: 365.0
 
 Based on the [SAO/NASA Astrophysics Data System (ADS)](https://ui.adsabs.harvard.edu/).
-Last updated: 11 December, 2026.
+Last updated: 12 December, 2026.
 
 ## First author (10)
 
@@ -78,11 +78,11 @@ Last updated: 11 December, 2026.
 
 - Aranguré, O., Kumari, N., Leitherer, C., Witstok, J., et al., 2026, arXiv e-prints, [2611.38199](https://doi.org/10.48550/arXiv.2611.38199). 'Investigating the highly ionized gas in UM 461: a reionization era analog'.
 
-- Genesis Community (incl. J. Witstok), 2026, arXiv e-prints, [2611.07027](https://doi.org/10.48550/arXiv.2611.07027). 'Why a Multi-Cycle Treasury Program is Essential to Maximize JWST's Scientific Contributions to Galaxy Formation' (1 citation).
+- Genesis Community (incl. J. Witstok), 2026, arXiv e-prints, [2611.07027](https://doi.org/10.48550/arXiv.2611.07027). 'Why a Multi-Cycle Treasury Program is Essential to Maximize JWST's Scientific Contributions to Galaxy Formation' (2 citations).
 
-- Katz, H., et al. (incl. J. Witstok), 2026, arXiv e-prints, [2611.10102](https://doi.org/10.48550/arXiv.2611.10102). 'What observations are needed to advance our theoretical understanding of galaxy formation at high redshift?'.
+- Katz, H., et al. (incl. J. Witstok), 2026, arXiv e-prints, [2611.10102](https://doi.org/10.48550/arXiv.2611.10102). 'What observations are needed to advance our theoretical understanding of galaxy formation at high redshift?' (1 citation).
 
-- Pacucci, F., et al. (incl. J. Witstok), 2026, arXiv e-prints, [2611.07006](https://doi.org/10.48550/arXiv.2611.07006). 'Black Hole Seeds and Little Red Dots: Connecting Formation and Growth with a JWST Multi-Cycle Treasury Program'.
+- Pacucci, F., et al. (incl. J. Witstok), 2026, arXiv e-prints, [2611.07006](https://doi.org/10.48550/arXiv.2611.07006). 'Black Hole Seeds and Little Red Dots: Connecting Formation and Growth with a JWST Multi-Cycle Treasury Program' (3 citations).
 
 - Sneppen, A., et al. (incl. J. Witstok), 2026, arXiv e-prints, [2611.05349](https://doi.org/10.48550/arXiv.2611.05349). 'UV spectra of little red dots: Broad-line N/C, gas recycling and black hole masses'.
 
@@ -136,9 +136,9 @@ Last updated: 11 December, 2026.
 
 - Helton, J., et al. (incl. J. Witstok), 2026, _The Astrophysical Journal Letters_, [1004, L30](https://doi.org/10.3847/2041-8213/ae7446). 'Ionizing Photon Production Efficiencies and Chemical Abundances at Cosmic Dawn Revealed by Ultradeep Rest-frame Optical Spectroscopy of JADES-GS-z14-0' (29 citations).
 
-- Nikopoulos, G., et al. (incl. J. Witstok), 2026, _Astronomy and Astrophysics_, [710, A136](https://doi.org/10.1051/0004-6361/202557604). 'Evidence of violation of case B recombination in little red dots' (48 citations).
-
 - Nikopoulos, G., et al. (incl. J. Witstok), 2026, arXiv e-prints, [2606.31515](https://doi.org/10.48550/arXiv.2606.31515). 'The metallicities of little red dot host galaxies: LRDs are metal poor, but not pristine' (14 citations).
+
+- Nikopoulos, G., et al. (incl. J. Witstok), 2026, _Astronomy and Astrophysics_, [710, A136](https://doi.org/10.1051/0004-6361/202557604). 'Evidence of violation of case B recombination in little red dots' (48 citations).
 
 - Pollock, C., et al. (incl. J. Witstok), 2026, arXiv e-prints, [2606.13078](https://doi.org/10.48550/arXiv.2606.13078). 'Chemical signatures from the first stars embedded in metal-poor gas in galaxies at cosmic dawn' (13 citations).
 
