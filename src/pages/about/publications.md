@@ -5,14 +5,14 @@ layout: '~/layouts/MarkdownLayout.astro'
 ---
 
 ## Summary
-164 publications (132 refereed), of which 10 as first author. Metrics:
-- 168701 reads, 86916 downloads, 16783 citations
+167 publications (132 refereed), of which 10 as first author. Metrics:
+- 168717 reads, 86932 downloads, 16761 citations
 - h-index: 72, m-index: 12.0, g-index: 128
-- i10-index: 140, i100-index: 51, read10-index: 1442.3
+- i10-index: 140, i100-index: 51, read10-index: 1438.9
 - tori index: 5.0, riq index: 373.0
 
 Based on the [SAO/NASA Astrophysics Data System (ADS)](https://ui.adsabs.harvard.edu/).
-Last updated: 15 December, 2026.
+Last updated: 16 December, 2026.
 
 ## First author (10)
 
@@ -36,7 +36,7 @@ Last updated: 15 December, 2026.
 
 - Witstok, J., Puchwein, E., Kulkarni, G., Smit, R., et al., 2021, _Astronomy and Astrophysics_, [650, A98](https://doi.org/10.1051/0004-6361/202040187). 'Prospects for observing the low-density cosmic web in Lyman-α emission' (25 citations).
 
-## Major contributions (13)
+## Major contributions (14)
 
 - Helton, J., Witstok, J., et al., 2026, arXiv e-prints, [2609.38080](https://doi.org/10.48550/arXiv.2609.38080). 'Discovery of the Lyman-$α$ Forest in a Star-Forming Galaxy at $z \approx 7.57$: Implications for the Timing and Topology of Cosmic Reionization' (3 citations).
 
@@ -54,7 +54,9 @@ Last updated: 15 December, 2026.
 
 - Maiolino, R., Scholtz, J., Witstok, J., et al., 2024, _Nature_, [627, 59](https://doi.org/10.1038/s41586-024-07052-5). 'A small and vigorous black hole in the early Universe' (599 citations).
 
-- Maiolino, R., Übler, H., Perna, M., Witstok, J., et al., 2026, _Monthly Notices of the Royal Astronomical Society_, [in press](https://doi.org/10.1093/mnras/stag2336). 'The search for Population III: Confirmation of a HeII emitter with no metal lines at z=10.6' (37 citations).
+- Maiolino, R., Übler, H., Perna, M., Witstok, J., et al., 2026, _Monthly Notices of the Royal Astronomical Society_, [in press](https://doi.org/10.1093/mnras/stag2336). 'The search for Population III: Confirmation of a HeII emitter with no metal lines at z=10.6'.
+
+- Maiolino, R., Übler, H., Perna, M., Witstok, J., et al., 2026, arXiv e-prints, [2603.20362](https://doi.org/10.48550/arXiv.2603.20362). 'The search for Population III: Confirmation of a HeII emitter with no metal lines at z=10.6' (37 citations).
 
 - Looser, T., D'Eugenio, F., Maiolino, R., Witstok, J., et al., 2024, _Nature_, [629, 53](https://doi.org/10.1038/s41586-024-07227-0). 'A recently quenched galaxy 700 million years after the Big Bang' (235 citations).
 
@@ -64,7 +66,7 @@ Last updated: 15 December, 2026.
 
 - Curtis-Lake, E., et al. (incl. J. Witstok), 2023, _Nature Astronomy_, [7, 622](https://doi.org/10.1038/s41550-023-01918-w). 'Spectroscopic confirmation of four metal-poor galaxies at z = 10.3-13.2' (545 citations).
 
-## Other (141)
+## Other (143)
 
 - Arriscado, L., et al. (incl. J. Witstok), 2026, _Astronomy and Astrophysics_, [716, A14](https://doi.org/10.1051/0004-6361/202661482). 'Unveiling the correlation between the UV 2175 Å dust attenuation bump, PAH emission, and gas-phase metallicity at cosmic noon'.
 
@@ -72,7 +74,7 @@ Last updated: 15 December, 2026.
 
 - Pérez-González, P., et al. (incl. J. Witstok), 2026, _The Astrophysical Journal_, [1012, 226](https://doi.org/10.3847/1538-4357/aeb37e). 'Little Red Dots: One Photometric Tag Concealing Diverse Spectroscopic Flavors of Massive Star Formation and Black Hole Activity' (80 citations).
 
-- Sneppen, A., et al. (incl. J. Witstok), 2026, _Astronomy and Astrophysics_, [716, A31](https://doi.org/10.1051/0004-6361/202662819). 'Inside the cocoon: A comprehensive explanation of the spectra of little red dots' (81 citations).
+- Sneppen, A., et al. (incl. J. Witstok), 2026, _Astronomy and Astrophysics_, [716, A31](https://doi.org/10.1051/0004-6361/202662819). 'Inside the cocoon: A comprehensive explanation of the spectra of little red dots'.
 
 - Sneppen, A., et al. (incl. J. Witstok), 2026, _Astronomy and Astrophysics_, [716, A8](https://doi.org/10.1051/0004-6361/202660334). 'Paschen jumps in little red dots: Evidence of nebular continua' (23 citations).
 
@@ -91,6 +93,8 @@ Last updated: 15 December, 2026.
 - Sneppen, A., et al. (incl. J. Witstok), 2026, arXiv e-prints, [2611.05349](https://doi.org/10.48550/arXiv.2611.05349). 'UV spectra of little red dots: Broad-line N/C, gas recycling and black hole masses'.
 
 - Algera, H., et al. (incl. J. Witstok), 2026, arXiv e-prints, [2610.21460](https://doi.org/10.48550/arXiv.2610.21460). 'Dust at cosmic dawn: unveiling the onset of dust and obscured star formation at $z\gtrsim8$' (1 citation).
+
+- Arriscado, L., et al. (incl. J. Witstok), 2026, arXiv e-prints, [2610.28743](https://doi.org/10.48550/arXiv.2610.28743). 'Unveiling the correlation between the UV 2175 Å dust attenuation bump, PAH emission, and gas-phase metallicity at cosmic noon'.
 
 - Cameron, A., et al. (incl. J. Witstok), 2026, _Monthly Notices of the Royal Astronomical Society_, [552, stag1575](https://doi.org/10.1093/mnras/stag1575). 'JADES: evolution of nitrogen abundances in star-forming galaxies from z ~ 1.5-7' (21 citations).
 
@@ -187,6 +191,8 @@ Last updated: 15 December, 2026.
 - Rusakov, V., et al. (incl. J. Witstok), 2026, _Nature_, [649, 574](https://doi.org/10.1038/s41586-025-09900-4). 'Little red dots as young supermassive black holes in dense ionized cocoons' (294 citations).
 
 - Scholtz, J., et al. (incl. J. Witstok), 2026, _Monthly Notices of the Royal Astronomical Society_, [545, staf2107](https://doi.org/10.1093/mnras/staf2107). 'JADES: carbon-enhanced, nitrogen-normal compact galaxy at z = 11.2' (19 citations).
+
+- Sneppen, A., et al. (incl. J. Witstok), 2026, arXiv e-prints, [2601.18864](https://doi.org/10.48550/arXiv.2601.18864). 'Inside the cocoon: a comprehensive explanation of the spectra of Little Red Dots' (81 citations).
 
 - Sun, F., et al. (incl. J. Witstok), 2026, arXiv e-prints, [2601.15961](https://doi.org/10.48550/arXiv.2601.15961). 'JADES: Discovery of Large Reservoirs of Small Dust Grains in the Circumgalactic Medium of Massive Galaxies at $z\sim3.5$ through Deep JWST/NIRCam Imaging and Grism Spectroscopy' (18 citations).
 
