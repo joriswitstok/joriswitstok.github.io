@@ -6,13 +6,13 @@ layout: '~/layouts/MarkdownLayout.astro'
 
 ## Summary
 164 publications (132 refereed), of which 10 as first author. Metrics:
-- 168918 reads, 87133 downloads, 16773 citations
+- 168936 reads, 87149 downloads, 16773 citations
 - h-index: 72, m-index: 12.0, g-index: 128
-- i10-index: 141, i100-index: 52, read10-index: 1426.2
+- i10-index: 141, i100-index: 52, read10-index: 1423.0
 - tori index: 4.9, riq index: 369.0
 
 Based on the [SAO/NASA Astrophysics Data System (ADS)](https://ui.adsabs.harvard.edu/).
-Last updated: 21 December, 2026.
+Last updated: 22 December, 2026.
 
 ## First author (10)
 
