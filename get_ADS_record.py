@@ -205,7 +205,7 @@ with open("./src/pages/about/publications.md", mode='w') as f:
     f.write("\n- h-index: {:d}, m-index: {:.1f}, g-index: {:d}".format(*[metrics["indicators"][i] for i in ['h', 'm', 'g']]))
     f.write("\n- i10-index: {:d}, i100-index: {:d}, read10-index: {:.1f}".format(*[metrics["indicators"][i] for i in ["i10", "i100", "read10"]]))
     f.write("\n- tori index: {:.1f}, riq index: {:.1f}".format(*[metrics["indicators"][i] for i in ["tori", "riq"]]))
-    f.write("\n\nBased on the [SAO/NASA Astrophysics Data System (ADS)](https://ui.adsabs.harvard.edu/).")
+    f.write("\n\nBased on the [SAO/NASA Astrophysics Data System (ADS)](https://scixplorer.org).")
     f.write("\nLast updated: {}.".format(current_date))
     f.write("\n\n## First author ({:d})".format(len(first_author_bibcodes)))
     for bibcode in first_author_bibcodes:
