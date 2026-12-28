@@ -11,7 +11,7 @@ layout: '~/layouts/MarkdownLayout.astro'
 - i10-index: 140, i100-index: 52, read10-index: 1404.8
 - tori index: 4.8, riq index: 366.0
 
-Based on the [SAO/NASA Astrophysics Data System (ADS)](https://ui.adsabs.harvard.edu/).
+Based on the [SAO/NASA Astrophysics Data System (ADS)](https://scixplorer.org).
 Last updated: 28 December, 2026.
 
 ## First author (10)
