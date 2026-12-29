@@ -8,11 +8,11 @@ layout: '~/layouts/MarkdownLayout.astro'
 164 publications (132 refereed), of which 10 as first author. Metrics:
 - 169077 reads, 87290 downloads, 16735 citations
 - h-index: 72, m-index: 12.0, g-index: 128
-- i10-index: 140, i100-index: 52, read10-index: 1404.8
+- i10-index: 140, i100-index: 52, read10-index: 1401.0
 - tori index: 4.8, riq index: 366.0
 
 Based on the [SAO/NASA Astrophysics Data System (ADS)](https://scixplorer.org).
-Last updated: 28 December, 2026.
+Last updated: 29 December, 2026.
 
 ## First author (10)
 
