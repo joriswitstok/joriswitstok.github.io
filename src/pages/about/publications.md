@@ -5,14 +5,14 @@ layout: '~/layouts/MarkdownLayout.astro'
 ---
 
 ## Summary
-164 publications (132 refereed), of which 10 as first author. Metrics:
-- 169077 reads, 87290 downloads, 16735 citations
+164 publications (133 refereed), of which 10 as first author. Metrics:
+- 168773 reads, 87106 downloads, 16713 citations
 - h-index: 72, m-index: 12.0, g-index: 128
-- i10-index: 140, i100-index: 52, read10-index: 1401.0
+- i10-index: 139, i100-index: 52, read10-index: 1388.6
 - tori index: 4.8, riq index: 366.0
 
 Based on the [SAO/NASA Astrophysics Data System (ADS)](https://scixplorer.org).
-Last updated: 29 December, 2026.
+Last updated: 30 December, 2026.
 
 ## First author (10)
 
@@ -60,7 +60,7 @@ Last updated: 29 December, 2026.
 
 - Kumari, N., Smit, R., Leitherer, C., Witstok, J., et al., 2024, _Monthly Notices of the Royal Astronomical Society_, [529, 781](https://doi.org/10.1093/mnras/stae252). 'A study of extreme C III]1908 &amp; [O III]88/[C II]157 emission in Pox 186: implications for JWST+ALMA (FUV + FIR) studies of distant galaxies' (21 citations).
 
-- Carniani, S., et al. (incl. J. Witstok), 2024, _Nature_, [633, 318](https://doi.org/10.1038/s41586-024-07860-9). 'Spectroscopic confirmation of two luminous galaxies at a redshift of 14' (425 citations).
+- Carniani, S., et al. (incl. J. Witstok), 2024, _Nature_, [633, 318](https://doi.org/10.1038/s41586-024-07860-9). 'Spectroscopic confirmation of two luminous galaxies at a redshift of 14' (424 citations).
 
 - Curtis-Lake, E., et al. (incl. J. Witstok), 2023, _Nature Astronomy_, [7, 622](https://doi.org/10.1038/s41550-023-01918-w). 'Spectroscopic confirmation of four metal-poor galaxies at z = 10.3-13.2' (544 citations).
 
@@ -77,6 +77,8 @@ Last updated: 29 December, 2026.
 - Sneppen, A., et al. (incl. J. Witstok), 2026, _Astronomy and Astrophysics_, [716, A8](https://doi.org/10.1051/0004-6361/202660334). 'Paschen jumps in little red dots: Evidence of nebular continua' (21 citations).
 
 - Trussler, J., et al. (incl. J. Witstok), 2026, arXiv e-prints, [2612.06269](https://doi.org/10.48550/arXiv.2612.06269). 'The blueprint of primeval galaxy assembly: strong UV line boosts tracing hard radiation fields unveiled in $z &gt; 9$ JADES NIRCam galaxies'.
+
+- Übler, H., et al. (incl. J. Witstok), 2026, _Astronomy and Astrophysics_, [716, L12](https://doi.org/10.1051/0004-6361/202659959). 'GA-NIFS and JADES: Confirmation of pristine gas near GN-z11'.
 
 - Algera, H., et al. (incl. J. Witstok), 2026, arXiv e-prints, [2611.32342](https://doi.org/10.48550/arXiv.2611.32342). 'The ALMA REBELS Survey: multi-band dust continuum observations reveal heavily obscured starbursts among UV-bright galaxies at $z\sim7$'.
 
@@ -138,9 +140,9 @@ Last updated: 29 December, 2026.
 
 - Helton, J., et al. (incl. J. Witstok), 2026, _The Astrophysical Journal Letters_, [1004, L30](https://doi.org/10.3847/2041-8213/ae7446). 'Ionizing Photon Production Efficiencies and Chemical Abundances at Cosmic Dawn Revealed by Ultradeep Rest-frame Optical Spectroscopy of JADES-GS-z14-0' (29 citations).
 
-- Nikopoulos, G., et al. (incl. J. Witstok), 2026, _Astronomy and Astrophysics_, [710, A136](https://doi.org/10.1051/0004-6361/202557604). 'Evidence of violation of case B recombination in little red dots' (49 citations).
-
 - Nikopoulos, G., et al. (incl. J. Witstok), 2026, arXiv e-prints, [2606.31515](https://doi.org/10.48550/arXiv.2606.31515). 'The metallicities of little red dot host galaxies: LRDs are metal poor, but not pristine' (14 citations).
+
+- Nikopoulos, G., et al. (incl. J. Witstok), 2026, _Astronomy and Astrophysics_, [710, A136](https://doi.org/10.1051/0004-6361/202557604). 'Evidence of violation of case B recombination in little red dots' (49 citations).
 
 - Pollock, C., et al. (incl. J. Witstok), 2026, arXiv e-prints, [2606.13078](https://doi.org/10.48550/arXiv.2606.13078). 'Chemical signatures from the first stars embedded in metal-poor gas in galaxies at cosmic dawn' (13 citations).
 
@@ -173,8 +175,6 @@ Last updated: 29 December, 2026.
 - Reumert, H., et al. (incl. J. Witstok), 2026, arXiv e-prints, [2603.13471](https://doi.org/10.48550/arXiv.2603.13471). 'A hot, nebular-dominated galaxy interacting with a pristine PopIII system uncovered by JWST' (7 citations).
 
 - Scholtz, J., et al. (incl. J. Witstok), 2026, _Nature Astronomy_, [10, 431](https://doi.org/10.1038/s41550-025-02751-z). 'Measurement of the gas consumption history of a massive quiescent galaxy' (34 citations).
-
-- Übler, H., et al. (incl. J. Witstok), 2026, arXiv e-prints, [2603.20360](https://doi.org/10.48550/arXiv.2603.20360). 'GA-NIFS and JADES: Confirmation of pristine gas near GN-z11' (22 citations).
 
 - Bakx, T., et al. (incl. J. Witstok), 2026, _Monthly Notices of the Royal Astronomical Society_, [546, staf2284](https://doi.org/10.1093/mnras/staf2284). 'Probing infrared eXcess to investigate early-Universe dust (PIXIEDust)' (19 citations).
 
@@ -278,7 +278,7 @@ Last updated: 29 December, 2026.
 
 - D'Eugenio, F., et al. (incl. J. Witstok), 2024, _Astronomy and Astrophysics_, [689, A152](https://doi.org/10.1051/0004-6361/202348636). 'JADES: Carbon enrichment 350 Myr after the Big Bang' (146 citations).
 
-- Endsley, R., et al. (incl. J. Witstok), 2024, _Monthly Notices of the Royal Astronomical Society_, [533, 1111](https://doi.org/10.1093/mnras/stae1857). 'The star-forming and ionizing properties of dwarf z 6-9 galaxies in JADES: insights on bursty star formation and ionized bubble growth' (245 citations).
+- Endsley, R., et al. (incl. J. Witstok), 2024, _Monthly Notices of the Royal Astronomical Society_, [533, 1111](https://doi.org/10.1093/mnras/stae1857). 'The star-forming and ionizing properties of dwarf z 6-9 galaxies in JADES: insights on bursty star formation and ionized bubble growth' (244 citations).
 
 - Maseda, M., et al. (incl. J. Witstok), 2024, _Astronomy and Astrophysics_, [689, A73](https://doi.org/10.1051/0004-6361/202449914). 'The NIRSpec Wide GTO Survey' (70 citations).
 
@@ -334,9 +334,9 @@ Last updated: 29 December, 2026.
 
 - Simmonds, C., et al. (incl. J. Witstok), 2023, _Monthly Notices of the Royal Astronomical Society_, [523, 5468](https://doi.org/10.1093/mnras/stad1749). 'The ionizing photon production efficiency at z ~ 6 for Lyman-alpha emitters using JEMS and MUSE' (89 citations).
 
-- Tacchella, S., et al. (incl. J. Witstok), 2023, _Monthly Notices of the Royal Astronomical Society_, [522, 6236](https://doi.org/10.1093/mnras/stad1408). 'JWST NIRCam + NIRSpec: interstellar medium and stellar populations of young galaxies with rising star formation and evolving gas reservoirs' (202 citations).
-
 - Tacchella, S., et al. (incl. J. Witstok), 2023, _The Astrophysical Journal_, [952, 74](https://doi.org/10.3847/1538-4357/acdbc6). 'JADES Imaging of GN-z11: Revealing the Morphology and Environment of a Luminous Galaxy 430 Myr after the Big Bang' (234 citations).
+
+- Tacchella, S., et al. (incl. J. Witstok), 2023, _Monthly Notices of the Royal Astronomical Society_, [522, 6236](https://doi.org/10.1093/mnras/stad1408). 'JWST NIRCam + NIRSpec: interstellar medium and stellar populations of young galaxies with rising star formation and evolving gas reservoirs' (202 citations).
 
 - Robertson, B., et al. (incl. J. Witstok), 2023, _Nature Astronomy_, [7, 611](https://doi.org/10.1038/s41550-023-01921-1). 'Identification and properties of intense star-forming galaxies at redshifts z &gt; 10' (336 citations).
 
