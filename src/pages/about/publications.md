@@ -6,13 +6,13 @@ layout: '~/layouts/MarkdownLayout.astro'
 
 ## Summary
 164 publications (133 refereed), of which 10 as first author. Metrics:
-- 168773 reads, 87106 downloads, 16713 citations
+- 169129 reads, 87342 downloads, 16732 citations
 - h-index: 72, m-index: 12.0, g-index: 128
-- i10-index: 139, i100-index: 52, read10-index: 1388.6
-- tori index: 4.8, riq index: 366.0
+- i10-index: 140, i100-index: 52, read10-index: 1395.3
+- tori index: 5.2, riq index: 380.0
 
 Based on the [SAO/NASA Astrophysics Data System (ADS)](https://scixplorer.org).
-Last updated: 30 December, 2026.
+Last updated: 31 December, 2026.
 
 ## First author (10)
 
@@ -78,7 +78,7 @@ Last updated: 30 December, 2026.
 
 - Trussler, J., et al. (incl. J. Witstok), 2026, arXiv e-prints, [2612.06269](https://doi.org/10.48550/arXiv.2612.06269). 'The blueprint of primeval galaxy assembly: strong UV line boosts tracing hard radiation fields unveiled in $z &gt; 9$ JADES NIRCam galaxies'.
 
-- Übler, H., et al. (incl. J. Witstok), 2026, _Astronomy and Astrophysics_, [716, L12](https://doi.org/10.1051/0004-6361/202659959). 'GA-NIFS and JADES: Confirmation of pristine gas near GN-z11'.
+- Übler, H., et al. (incl. J. Witstok), 2026, _Astronomy and Astrophysics_, [716, L12](https://doi.org/10.1051/0004-6361/202659959). 'GA-NIFS and JADES: Confirmation of pristine gas near GN-z11' (22 citations).
 
 - Algera, H., et al. (incl. J. Witstok), 2026, arXiv e-prints, [2611.32342](https://doi.org/10.48550/arXiv.2611.32342). 'The ALMA REBELS Survey: multi-band dust continuum observations reveal heavily obscured starbursts among UV-bright galaxies at $z\sim7$'.
 
